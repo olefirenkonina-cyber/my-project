@@ -1,0 +1,50 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  background-color: lightblue;
+}
+
+/*Зроби цей сайт красивим 😉*/
+h1{
+    color: #1ca4e8;
+}
+img{
+    width: 500px;
+}
+p{
+    color: #50a9cc;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0a638c;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+h2{
+    color: #1ca4e8;
+}
+.bottle{
+    width: 300px;
+}
+.hero-block{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 90vh;
+    color: yellow;
+    background-image: url("img4.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.hero-block h1{
+    color: #6dab03;
+}
+.hero-block p{
+    color: #94e607;
+}
